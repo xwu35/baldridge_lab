@@ -62,3 +62,11 @@ sudo R
 install.packages('pheatmap')
 q() # exit R
 ```
+
+### 5. Grant read permission to the group
+
+All the files need to have group read permissions. Otherwise, it throws an error, although this was not necessary before.
+
+```bash
+chmod g+r file_name # expect file permission to be like this: -rwxr-----
+```
